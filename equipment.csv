@@ -1,0 +1,10 @@
+item_id,name,total_stock,available,loan_hours,times_issued,damage_count
+E01,Basketball,5,5,2,4,0
+E02,Badminton Racket,8,8,2,3,0
+E03,Cricket Bat,4,4,3,4,0
+E04,Volleyball,1,1,2,2,0
+E05,Football,5,5,2,3,1
+E06,Tennis Racket,3,3,2,2,0
+E07,Table Tennis Bat,6,6,2,2,0
+E08,Cricket Stumps,4,4,3,2,0
+E09,Volleyball Net,2,2,4,1,0
